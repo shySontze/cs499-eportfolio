@@ -1,0 +1,12 @@
+name,phone,website,email,category,city,state
+Cascade Auto Detail,(206) 555-0111,https://cascadeautodetail.example.com,info@cascadeautodetail.example.com,auto_detailing,Seattle,WA
+Olympic Shine Detailing,(206) 555-0112,https://olympicshine.example.com,contact@olympicshine.example.com,auto_detailing,Bellevue,WA
+Sound Precision Detail,(253) 555-0113,https://soundprecision.example.com,support@soundprecision.example.com,auto_detailing,Tacoma,WA
+Rainier Tint & Wrap,(425) 555-0114,https://rainiertint.example.com,service@rainiertint.example.com,other,Kirkland,WA
+Pacific Northwest Tint,(206) 555-0115,,pnwtint@example.com,other,Seattle,WA
+Northwest Ceramic Co,,https://nwceramic.example.com,hello@nwceramic.example.com,auto_detailing,Redmond,WA
+Summit Auto Care,(206) 555-0116,https://summitautocare.example.com,,unknown,Renton,WA
+Pioneer Square Detailing,(206) 555-0117,https://pioneersquaredetail.example.com,pioneer@example.com,auto_detailing,Seattle,WA
+Evergreen Auto Clean,(425) 555-0118,https://evergreenclean.example.com,clean@evergreen.example.com,auto_detailing,Bothell,WA
+Bellevue Premier Detail,(425) 555-0119,https://bellevuepremier.example.com,premier@example.com,auto_detailing,Bellevue,WA
+
